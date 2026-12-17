@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.7
+
+- Update the default agent image to 8.19.1.
+
 ## 0.10.6
 
 - Update the default agent image to 8.18.0.
