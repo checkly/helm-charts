@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   agent:
   - apiVersion: v2
+    appVersion: 8.19.1
+    created: "2026-12-17T10:57:50.253175088Z"
+    description: Checkly Agent
+    digest: 5ec7f9a3d7ab4950393f00856b0b8cee4800abbf7438a43f953a4869bd6b4fae
+    name: agent
+    type: application
+    urls:
+    - https://github.com/checkly/helm-charts/releases/download/agent-0.10.7/agent-0.10.7.tgz
+    version: 0.10.7
+  - apiVersion: v2
     appVersion: 8.18.0
     created: "2026-12-08T14:51:59.608066097Z"
     description: Checkly Agent
@@ -291,4 +301,4 @@ entries:
     urls:
     - https://github.com/checkly/helm-charts/releases/download/agent-0.1.0/agent-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-08T14:51:59.608515777Z"
+generated: "2026-12-17T10:57:50.253551629Z"
