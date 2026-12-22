@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.8
+
+- Update the default agent image to 8.20.0. Browser and Multistep scripts now run as the agent’s operating system user and can read its API key. Use separate private locations for different trust groups.
+
 ## 0.10.7
 
 - Update the default agent image to 8.19.1.
